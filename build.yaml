@@ -1,0 +1,18 @@
+targets:
+  $default:
+    builders:
+      json_serializable:
+        options:
+          # JSON 직렬화 옵션
+          explicit_to_json: true
+          field_rename: snake
+          include_if_null: false
+      
+      freezed:
+        options:
+          # Freezed 옵션
+          json: true
+          when: true
+          map: true
+          equal: true
+          toString: true
